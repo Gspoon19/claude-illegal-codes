@@ -8,7 +8,7 @@ These are standard Claude Code skills. Drop any folder into your skills director
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/Jakeschincariol/claude-illegal-codes.git
+git clone https://github.com/Gspoon19/claude-illegal-codes.git
 cd claude-illegal-codes
 
 # 2. Copy any skill folder into your Claude Code skills directory
@@ -44,7 +44,8 @@ Each skill lives in its own folder containing a single `SKILL.md`. No time to in
 
 ## Credit
 
-Made by Jake Schincariol, [opusjake.ai](https://opusjake.ai). Read [the full write-up](https://opusjake.ai/r/illegal-codes).
+Made by Jake Schincariol, [opusjake.ai](https://opusjake.ai). This copy is a fork of
+[Jakeschincariol/claude-illegal-codes](https://github.com/Jakeschincariol/claude-illegal-codes). Read [the full write-up](https://opusjake.ai/r/illegal-codes).
 
 ## License
 
